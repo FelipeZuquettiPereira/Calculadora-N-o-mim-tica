@@ -1,0 +1,46 @@
+.box{
+    display: block;
+    padding: 40px;
+    background-image: linear-gradient(to right, blue, black);
+    align-content:center;
+    align-items: center;
+    justify-content: space-between;
+    height: 100px;
+    border-radius: 10px;
+}
+
+input{
+    height: 40px;
+    padding: 10px;
+}
+
+.botoes{
+    padding: 5px;
+    background-color: gray;
+    height: 40px;
+    width: 40px;
+    color: white;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    display: flex;
+    margin: 10px;
+    border-radius: 20px;
+    font-size: larger;
+}
+
+.botoes:hover{
+    background-color: rgb(94, 92, 92);
+}
+
+body{
+    justify-content: center;
+    align-content: center;
+    display: flex;
+    align-items: center;
+}
+
+div{
+    display: flex;
+    justify-content: space-between;
+}
