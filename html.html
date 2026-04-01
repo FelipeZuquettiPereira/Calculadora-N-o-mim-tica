@@ -4,6 +4,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculos Incríveis</title>
     <link rel="stylesheet" href="css.css">
+    <script src="Java.js"></script>
 </head>
 <body>
    
@@ -16,11 +17,13 @@
        
         
         <div>
-            <div class="botoes"><b>+</b></div>
-            <div class="botoes"><b>-</b></div>
-            <div class="botoes"><b>*</b></div>
-            <div class="botoes"><b>/</b></div>
+            <button class="botoes" onclick="soma()">+</button>
+            <button class="botoes" onclick="menos()">-</button>
+            <button class="botoes" onclick="multi()">*</button>
+            <button class="botoes" onclick="divi()">/</button>
         </div>
+
+        <p id="resposta">resultado aqui</p>
         
     </div>
 
